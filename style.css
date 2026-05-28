@@ -1,0 +1,33 @@
+body{
+    background-color: #f1f1f1;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    font-weight: bolder;
+}
+
+.navigation{
+    background-color: #000;
+    border-top: 2px solid #00fbff;
+    padding: 12px 40px;
+    position: fixed;
+}
+
+.brand-logo{
+    height: 40px;
+    width: 40px;
+   
+}
+
+.navigation-links{
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 35px;
+    font-weight: bolder;
+}
+
+.navigation-links:hover{
+    color: #00fbff;
+}
